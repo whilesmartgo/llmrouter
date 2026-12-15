@@ -1,0 +1,210 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "api": "openai_chat",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "auth": "bearer",
+    "doc": "https://platform.openai.com/docs/models",
+    "region": "global",
+    "source": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "api": "anthropic_messages",
+    "base_url": "https://api.anthropic.com/v1",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "auth": "x-api-key",
+    "doc": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "region": "global",
+    "source": "https://platform.claude.com/docs/en/api/messages/create"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "api": "gemini",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "api_key_env": "GOOGLE_API_KEY",
+    "auth": "query",
+    "doc": "https://ai.google.dev/gemini-api/docs/models",
+    "region": "global",
+    "source": "https://ai.google.dev/api/generate-content/generate-content"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "api": "openai_chat",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "auth": "bearer",
+    "doc": "https://openrouter.ai/models",
+    "region": "global"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "api": "openai_chat",
+    "base_url": "https://api.mistral.ai/v1",
+    "api_key_env": "MISTRAL_API_KEY",
+    "auth": "bearer",
+    "doc": "https://docs.mistral.ai/getting-started/models/",
+    "region": "global",
+    "source": "https://docs.mistral.ai/api/endpoint/chat"
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "api": "openai_chat",
+    "base_url": "https://api.groq.com/openai/v1",
+    "api_key_env": "GROQ_API_KEY",
+    "auth": "bearer",
+    "doc": "https://console.groq.com/docs/models",
+    "region": "global",
+    "source": "https://console.groq.com/docs/api-reference"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "api": "openai_chat",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "auth": "bearer",
+    "doc": "https://api-docs.deepseek.com/quick_start/pricing",
+    "region": "global",
+    "param_mappings": {
+      "max_completion_tokens": "max_tokens"
+    }
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba",
+    "api": "openai_chat",
+    "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "auth": "bearer",
+    "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "region": "global"
+  },
+  {
+    "id": "alibaba-cn",
+    "name": "Alibaba (China)",
+    "api": "openai_chat",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "auth": "bearer",
+    "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "region": "cn"
+  },
+  {
+    "id": "moonshotai",
+    "name": "Moonshot AI",
+    "api": "openai_chat",
+    "base_url": "https://api.moonshot.ai/v1",
+    "api_key_env": "MOONSHOT_API_KEY",
+    "auth": "bearer",
+    "doc": "https://platform.kimi.ai/docs/api/chat",
+    "region": "global"
+  },
+  {
+    "id": "moonshotai-cn",
+    "name": "Moonshot AI (China)",
+    "api": "openai_chat",
+    "base_url": "https://api.moonshot.cn/v1",
+    "api_key_env": "MOONSHOT_API_KEY",
+    "auth": "bearer",
+    "doc": "https://platform.kimi.com/docs/api/chat",
+    "region": "cn"
+  },
+  {
+    "id": "zhipuai",
+    "name": "Zhipu AI",
+    "api": "openai_chat",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
+    "api_key_env": "ZHIPU_API_KEY",
+    "auth": "bearer",
+    "doc": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+    "region": "cn"
+  },
+  {
+    "id": "zai",
+    "name": "Z.AI",
+    "api": "openai_chat",
+    "base_url": "https://api.z.ai/api/paas/v4",
+    "api_key_env": "ZHIPU_API_KEY",
+    "auth": "bearer",
+    "doc": "https://docs.z.ai/guides/overview/pricing",
+    "region": "global"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax (minimax.io)",
+    "api": "anthropic_messages",
+    "base_url": "https://api.minimax.io/anthropic/v1",
+    "api_key_env": "MINIMAX_API_KEY",
+    "auth": "x-api-key",
+    "doc": "https://platform.minimax.io/docs/guides/quickstart",
+    "region": "global"
+  },
+  {
+    "id": "minimax-cn",
+    "name": "MiniMax (minimax.cn)",
+    "api": "anthropic_messages",
+    "base_url": "https://api.minimax.cn/anthropic/v1",
+    "api_key_env": "MINIMAX_API_KEY",
+    "auth": "x-api-key",
+    "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+    "region": "cn"
+  },
+  {
+    "id": "siliconflow",
+    "name": "SiliconFlow",
+    "api": "openai_chat",
+    "base_url": "https://api.siliconflow.com/v1",
+    "api_key_env": "SILICONFLOW_API_KEY",
+    "auth": "bearer",
+    "doc": "https://cloud.siliconflow.com/models",
+    "region": "global"
+  },
+  {
+    "id": "siliconflow-cn",
+    "name": "SiliconFlow (China)",
+    "api": "openai_chat",
+    "base_url": "https://api.siliconflow.cn/v1",
+    "api_key_env": "SILICONFLOW_CN_API_KEY",
+    "auth": "bearer",
+    "doc": "https://cloud.siliconflow.com/models",
+    "region": "cn"
+  },
+  {
+    "id": "stepfun",
+    "name": "StepFun (China)",
+    "api": "openai_chat",
+    "base_url": "https://api.stepfun.com/v1",
+    "api_key_env": "STEPFUN_API_KEY",
+    "auth": "bearer",
+    "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
+    "region": "cn"
+  },
+  {
+    "id": "volcengine",
+    "name": "Volcengine Ark",
+    "api": "openai_chat",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "api_key_env": "ARK_API_KEY",
+    "auth": "bearer",
+    "doc": "https://www.volcengine.com/docs/82379/1330310",
+    "region": "cn"
+  },
+  {
+    "id": "tencent-tokenhub",
+    "name": "Tencent TokenHub",
+    "api": "openai_chat",
+    "base_url": "https://tokenhub.tencentmaas.com/v1",
+    "api_key_env": "TENCENT_TOKENHUB_API_KEY",
+    "auth": "bearer",
+    "doc": "https://cloud.tencent.com/document/product/1823/130050",
+    "region": "cn"
+  }
+]
